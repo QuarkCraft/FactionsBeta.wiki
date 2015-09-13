@@ -1,1 +1,1 @@
-[Pagina Web QuarkCraft](www.quarkcraft.net)
+[Pagina Web Oficial](http://quarkcraft.net/)
