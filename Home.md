@@ -12,3 +12,14 @@ A continuación se expondrá un **Índice** con todas las páginas de esta Wiki,
 
 - [Mundo](Mundo)
 
+
+***
+
+# ¡¡¡ IMPORTANTE !!!
+
+Esta Wiki está en CONSTRUCCIÓN debido a que este modo de juego está aún en desarrollo por lo que no todo debe de interpretarse al pie de la letra, ya que puede cambiar antes de abrir.
+
+***
+
+## FECHA DE APERTURA: _PRÓXIMAMENTE_
+
