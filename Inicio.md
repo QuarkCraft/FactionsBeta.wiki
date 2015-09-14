@@ -10,3 +10,5 @@ A continuación se expondrá un **Índice** con todas las página de esta Wiki, 
 
 - [Economía](Economía)
 
+- [Mundo](Mundo)
+
