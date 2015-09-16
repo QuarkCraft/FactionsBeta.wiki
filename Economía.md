@@ -4,20 +4,26 @@ La economía en **Factions** es una de las cosas mas importantes de esta modalid
 
 Actualmente en este modo de juego se puede ganar dinero de las siguientes formas:
 
- - Votando al servidor en alguna de las 2 páginas de votaciones (&&&& Monedas por voto)
+ - Votando al servidor en alguna de las 2 páginas de votaciones (&&&& Monedas por voto).
 
  - Vendiendo tus objetos en la _Tienda_ o en las _Subastas_.
 
- - Matando criaturas (Orcos, Jefes Finales, Reyes, etc.)
+ - Matando criaturas (Orcos, Jefes Finales, Reyes, etc.).
 
- - Adquiriendo algún _RANGO DE PAGO_ o comprando _DINERO_ en la [Tienda](http://quarkcraft.buycraft.net/)
+ - Adquiriendo algún _RANGO DE PAGO_ o comprando _DINERO_ en la [Tienda](http://quarkcraft.buycraft.net/).
 
 ### Formas recomendadas para conseguir dinero:
 
-- Granja de Calamares o Tintes (Se vende Tinta/Tintes)
+- Granja de Calamares o Tintes (Se vende Tinta/Tintes).
 
-- Granja de Carbón Vegetal (Carbón que se obtiene al quemar troncos de árbol)
+- Granja de Carbón Vegetal (Carbón que se obtiene al quemar troncos de árbol).
 
-- Granja de Cuero/Plumas (Con spawners de vaca/pollo)
+- Granja de Cactus/Calabazas/Caña de Azúcar.
 
-- Matar Monstruos en los Campamentos (Reyes, Jefes finales, Orcos, etc.)
+- Matar Monstruos en los Campamentos (Reyes, Jefes finales, Orcos, etc.).
+
+### Precios de venta de esos objetos:
+
+![](https://i.gyazo.com/57ea71375167a075699453a4a7181a25.png)
+
+Cada pepita de oro equivale a 1 moneda, por lo que, por ejemplo, cada carbón vegetal se vendería por 4 monedas.
