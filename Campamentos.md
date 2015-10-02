@@ -15,15 +15,17 @@ Puedes obtener muchos items diferentes al limpiar campamentos. Entre ellos, cabe
 ## **Campamentos actuales**
 
 **Campamento orco**
-![](https://i.gyazo.com/5e7ffd010e1327e2287812a7e33f970e.png)  Orco Jinete
-![](https://i.gyazo.com/24f24417b3904b3326d3196e3cb664b2.png)  Orco Guerrero
-![](https://i.gyazo.com/cb200f622a012f5b4d77e8619db4ac6c.png)  Orco Guardián
-![](https://i.gyazo.com/63b5913cf484399e939c1e4362cab06c.png)  Orco Berserker
-![](https://i.gyazo.com/5175a921a08496c6c15a22cda67d62e0.png)  Orco Arquero
-![](https://i.gyazo.com/b1bb0119a1dfbd5508a442b328970c12.png)  Orco Rey
+
+![](https://i.gyazo.com/5e7ffd010e1327e2287812a7e33f970e.png)
+![](https://i.gyazo.com/24f24417b3904b3326d3196e3cb664b2.png)
+![](https://i.gyazo.com/cb200f622a012f5b4d77e8619db4ac6c.png)
+![](https://i.gyazo.com/63b5913cf484399e939c1e4362cab06c.png)
+![](https://i.gyazo.com/5175a921a08496c6c15a22cda67d62e0.png)
+![](https://i.gyazo.com/b1bb0119a1dfbd5508a442b328970c12.png)
 
 **Campamento Vampiro**
-![](https://i.gyazo.com/7067ca09248e21b174cfb7751b87dc8b.png)  Vampiro Soldado
-![](https://i.gyazo.com/28a44d2b6bdbc0a0614d411303ffb2fa.png)  Vampiro Jefe
-![](https://i.gyazo.com/6c301a837e4a4c246133aad04f05c64b.png)  Vampiro Esbirro
-![](https://i.gyazo.com/2ad9a6ef9317f6b74017f8c5f4f695d6.png)  Drácula
+
+![](https://i.gyazo.com/7067ca09248e21b174cfb7751b87dc8b.png)
+![](https://i.gyazo.com/28a44d2b6bdbc0a0614d411303ffb2fa.png)
+![](https://i.gyazo.com/6c301a837e4a4c246133aad04f05c64b.png)
+![](https://i.gyazo.com/2ad9a6ef9317f6b74017f8c5f4f695d6.png)
