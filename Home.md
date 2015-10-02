@@ -25,5 +25,4 @@ Esta Wiki está en CONSTRUCCIÓN debido a que este modo de juego está aún en d
 
 ***
 
-## FECHA DE APERTURA: _PRÓXIMAMENTE_
-
+## Estado actual : BETA
