@@ -12,6 +12,10 @@ A continuación se expondrá un **Índice** con todas las páginas de esta Wiki,
 
 - [Mundo](Mundo)
 
+- [Koths](Koths)
+
+- [Campamentos](Campamentos)
+
 
 ***
 
