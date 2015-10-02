@@ -30,16 +30,22 @@ Cada pepita de oro equivale a 1 moneda, por lo que, por ejemplo, cada carbón ve
 
 ### Recompensas por matar Monstruos:
 
-![](https://i.gyazo.com/f1ce2756c8aba6f543d93dde074d4e74.png) **Orco Guerrero**  --  **100 Monedas**
+**Orco Guerrero**  --  **100 Monedas**
 
-![](https://i.gyazo.com/841e90b05a80de80e806bdd25109eb3f.png) **Orco Berserker**  --  **90 Monedas**
+**Orco Berserker**  --  **90 Monedas**
 
-![](https://i.gyazo.com/d20a5bbc5aa4a5c3049a309ec392da70.png) **Orco Guardián**  --  **125 Monedas**
+**Orco Guardián**  --  **125 Monedas**
 
-![](https://i.gyazo.com/72d92be500299317d5e27f0c98048427.png) **Goblin Espadachín**  --  **90 Monedas**
+**Goblin Espadachín**  --  **90 Monedas**
 
-![](https://i.gyazo.com/a6d7f5dd6769225b4667d530fd9e90dc.png) **Goblin Jinete**  --  **100 Monedas**
+**Goblin Jinete**  --  **100 Monedas**
 
-![](https://i.gyazo.com/de15f9e15c99237eb99ec22161d800b4.png) **Orco Arquero**  --  **80 Monedas**
+**Orco Arquero**  --  **80 Monedas**
 
-![](https://i.gyazo.com/e5abbb3a6eca6a451c0f1d16e781becb.png) **Orco Rey**  --  **500 Monedas**
+**Orco Rey**  --  **500 Monedas**
+
+**Vampiro Esbirro**  --  **80 Monedas**
+
+**Vampiro Jefe**  --  **125 Monedas**
+
+**Drácula**  --  **1000 Monedas**
