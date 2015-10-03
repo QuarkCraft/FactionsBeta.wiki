@@ -1,4 +1,4 @@
-Los **Koths** o **Rey de la Colina** son zonas designadas en el mapa que deben ser capturadas para recibir recompensas variadas. Son una forma de diversión y de economía alternativa. Os dejo a continuación una lista de Koths, coordenadas y horas establecidas para su captura :
+Los **Koths** o **Rey de la Colina** son zonas designadas en el mapa que deben ser capturadas para recibir recompensas variadas. Son una forma de diversión y de economía alternativa. Como premio a su captura, podréis disfrutar de recompensas personalizadas ( items valiosos y únicos ) además de 2 de power de facción y 2500 monedas. Os dejo a continuación una lista de Koths, coordenadas y horas establecidas para su captura :
 
 # **Mina**
 
